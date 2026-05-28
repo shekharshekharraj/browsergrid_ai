@@ -1,0 +1,6 @@
+certifi
+httpx
+motor
+prometheus-client
+psutil
+redis

@@ -1,0 +1,12 @@
+apiVersion: 1
+
+providers:
+  - name: BrowserGrid Dashboards
+    orgId: 1
+    folder: BrowserGrid
+    type: file
+    disableDeletion: true
+    allowUiUpdates: false
+    updateIntervalSeconds: 15
+    options:
+      path: /var/lib/grafana/dashboards

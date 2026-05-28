@@ -1,0 +1,14 @@
+beautifulsoup4
+certifi
+fastapi
+httpx
+langfuse
+langgraph
+langgraph-checkpoint-postgres
+motor
+playwright
+prometheus-client
+prometheus-fastapi-instrumentator
+psycopg[binary]
+redis
+uvicorn[standard]

@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+weaviate-client
+httpx
+pydantic
+packaging
