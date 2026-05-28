@@ -3,7 +3,6 @@
 > Cloud-native distributed browser infrastructure platform that orchestrates  
 > AI-controlled browsers to automate internet workflows at scale.
 
-![CI](https://github.com/your-username/browsergrid-ai/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green?logo=fastapi)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
